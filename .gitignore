@@ -1,0 +1,14 @@
+.toolchain/
+.cache/
+.pydeps/
+node_modules/
+logs/*.log
+logs/*.mp4
+logs/audit/*.png
+!logs/audit/transitions_sheet*.png
+logs/flash/*.png
+!logs/flash/flash_sheet.png
+audio/mix_raw.wav
+audio/master_audio_tmp.wav
+*.render_tmp/
+.DS_Store

@@ -1,0 +1,19 @@
+{
+  "name": "gemini-short",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Why Gemini AI hits different — deterministic 3D YouTube Short pipeline",
+  "scripts": {
+    "keyframes": "node scripts/render_keyframes.mjs",
+    "render": "node scripts/render_final.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.55.0",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@fontsource/jetbrains-mono": "^5.2.0",
+    "@fontsource/space-grotesk": "^5.2.0"
+  }
+}

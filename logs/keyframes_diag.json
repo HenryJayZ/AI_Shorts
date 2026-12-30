@@ -1,0 +1,168 @@
+{
+  "backend": "llvmpipe",
+  "gpu": {
+    "vendor": "Google Inc. (Mesa)",
+    "renderer": "ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2)",
+    "maxSamples": 4,
+    "msaa": 4,
+    "maxAnisotropy": 16,
+    "webgl2": true
+  },
+  "frames": [
+    {
+      "id": "01_frame0",
+      "t": 0,
+      "label": "Frame 0 · hook tiles",
+      "msRender": 5,
+      "msCapture": 2028,
+      "bytes": 2914006,
+      "file": "keyframes/01_frame0_0.00s.png"
+    },
+    {
+      "id": "02_mid_hook",
+      "t": 1.62,
+      "label": "Mid-hook · star assembled",
+      "msRender": 121,
+      "msCapture": 1386,
+      "bytes": 2976290,
+      "file": "keyframes/02_mid_hook_1.62s.png"
+    },
+    {
+      "id": "03_act2_live",
+      "t": 5.38,
+      "label": "Act 2 · Gemini Live",
+      "msRender": 109,
+      "msCapture": 1483,
+      "bytes": 2990253,
+      "file": "keyframes/03_act2_live_5.38s.png"
+    },
+    {
+      "id": "04_act2_context",
+      "t": 7.32,
+      "label": "Act 2 · 1M+ context",
+      "msRender": 13,
+      "msCapture": 761,
+      "bytes": 3030012,
+      "file": "keyframes/04_act2_context_7.32s.png"
+    },
+    {
+      "id": "05_act2_workspace",
+      "t": 11.72,
+      "label": "Act 2 · Google Workspace",
+      "msRender": 9,
+      "msCapture": 812,
+      "bytes": 3037422,
+      "file": "keyframes/05_act2_workspace_11.72s.png"
+    },
+    {
+      "id": "06_act3_nano",
+      "t": 14.05,
+      "label": "Act 3 · Nano Banana",
+      "msRender": 307,
+      "msCapture": 932,
+      "bytes": 3087924,
+      "file": "keyframes/06_act3_nano_14.05s.png"
+    },
+    {
+      "id": "07_act3_omni",
+      "t": 15.92,
+      "label": "Act 3 · Omni",
+      "msRender": 82,
+      "msCapture": 513,
+      "bytes": 2995438,
+      "file": "keyframes/07_act3_omni_15.92s.png"
+    },
+    {
+      "id": "08_act3_lyria",
+      "t": 18.18,
+      "label": "Act 3 · Lyria 3",
+      "msRender": 104,
+      "msCapture": 873,
+      "bytes": 3011699,
+      "file": "keyframes/08_act3_lyria_18.18s.png"
+    },
+    {
+      "id": "09_act4_hero",
+      "t": 20.56,
+      "label": "Act 4 · hero pullback",
+      "msRender": 4,
+      "msCapture": 1197,
+      "bytes": 3001012,
+      "file": "keyframes/09_act4_hero_20.56s.png"
+    },
+    {
+      "id": "10_ending",
+      "t": 22.5,
+      "label": "Ending · CTA settle",
+      "msRender": 17,
+      "msCapture": 976,
+      "bytes": 2967626,
+      "file": "keyframes/10_ending_22.50s.png"
+    }
+  ],
+  "keyframes": [
+    {
+      "id": "01_frame0",
+      "t": 0,
+      "label": "Frame 0 · hook tiles"
+    },
+    {
+      "id": "02_mid_hook",
+      "t": 1.62,
+      "label": "Mid-hook · star assembled"
+    },
+    {
+      "id": "03_act2_live",
+      "t": 5.38,
+      "label": "Act 2 · Gemini Live"
+    },
+    {
+      "id": "04_act2_context",
+      "t": 7.32,
+      "label": "Act 2 · 1M+ context"
+    },
+    {
+      "id": "05_act2_workspace",
+      "t": 11.72,
+      "label": "Act 2 · Google Workspace"
+    },
+    {
+      "id": "06_act3_nano",
+      "t": 14.05,
+      "label": "Act 3 · Nano Banana"
+    },
+    {
+      "id": "07_act3_omni",
+      "t": 15.92,
+      "label": "Act 3 · Omni"
+    },
+    {
+      "id": "08_act3_lyria",
+      "t": 18.18,
+      "label": "Act 3 · Lyria 3"
+    },
+    {
+      "id": "09_act4_hero",
+      "t": 20.56,
+      "label": "Act 4 · hero pullback"
+    },
+    {
+      "id": "10_ending",
+      "t": 22.5,
+      "label": "Ending · CTA settle"
+    }
+  ],
+  "fontsOk": true,
+  "composer": {
+    "width": 1080,
+    "height": 1920,
+    "samples": 4,
+    "bloom": [
+      0.42,
+      0.48,
+      0.86
+    ]
+  },
+  "bootMs": 11358,
+  "logs": []
+}

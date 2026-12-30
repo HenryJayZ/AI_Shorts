@@ -1,0 +1,166 @@
+{
+  "frames": [
+    {
+      "id": "0.25_tiles_swirl",
+      "t": 0.25,
+      "file": "logs/audit/0.25_tiles_swirl_0.25s.png",
+      "label": "0.25 tiles swirl"
+    },
+    {
+      "id": "0.62_tiles_collapse",
+      "t": 0.62,
+      "file": "logs/audit/0.62_tiles_collapse_0.62s.png",
+      "label": "0.62 tiles collapse"
+    },
+    {
+      "id": "0.94_burst",
+      "t": 0.94,
+      "file": "logs/audit/0.94_burst_0.94s.png",
+      "label": "0.94 burst"
+    },
+    {
+      "id": "1.08_shockwave",
+      "t": 1.08,
+      "file": "logs/audit/1.08_shockwave_1.08s.png",
+      "label": "1.08 shockwave"
+    },
+    {
+      "id": "2.12_star_to_core",
+      "t": 2.12,
+      "file": "logs/audit/2.12_star_to_core_2.12s.png",
+      "label": "2.12 star to core"
+    },
+    {
+      "id": "2.30_star_to_core_b",
+      "t": 2.3,
+      "file": "logs/audit/2.30_star_to_core_b_2.30s.png",
+      "label": "2.30 star to core b"
+    },
+    {
+      "id": "5.85_card_switch_a",
+      "t": 5.85,
+      "file": "logs/audit/5.85_card_switch_a_5.85s.png",
+      "label": "5.85 card switch a"
+    },
+    {
+      "id": "6.05_card_switch_b",
+      "t": 6.05,
+      "file": "logs/audit/6.05_card_switch_b_6.05s.png",
+      "label": "6.05 card switch b"
+    },
+    {
+      "id": "6.22_card1_land",
+      "t": 6.22,
+      "file": "logs/audit/6.22_card1_land_6.22s.png",
+      "label": "6.22 card1 land"
+    },
+    {
+      "id": "10.76_card_switch_c",
+      "t": 10.76,
+      "file": "logs/audit/10.76_card_switch_c_10.76s.png",
+      "label": "10.76 card switch c"
+    },
+    {
+      "id": "11.00_card_switch_d",
+      "t": 11,
+      "file": "logs/audit/11.00_card_switch_d_11.00s.png",
+      "label": "11.00 card switch d"
+    },
+    {
+      "id": "11.18_card2_land",
+      "t": 11.18,
+      "file": "logs/audit/11.18_card2_land_11.18s.png",
+      "label": "11.18 card2 land"
+    },
+    {
+      "id": "12.55_core_to_create",
+      "t": 12.55,
+      "file": "logs/audit/12.55_core_to_create_12.55s.png",
+      "label": "12.55 core to create"
+    },
+    {
+      "id": "12.95_to_nano_b",
+      "t": 12.95,
+      "file": "logs/audit/12.95_to_nano_b_12.95s.png",
+      "label": "12.95 to nano b"
+    },
+    {
+      "id": "13.36_nano_land",
+      "t": 13.36,
+      "file": "logs/audit/13.36_nano_land_13.36s.png",
+      "label": "13.36 nano land"
+    },
+    {
+      "id": "15.32_whip_nano_omni",
+      "t": 15.32,
+      "file": "logs/audit/15.32_whip_nano_omni_15.32s.png",
+      "label": "15.32 whip nano omni"
+    },
+    {
+      "id": "15.40_whip_mid",
+      "t": 15.4,
+      "file": "logs/audit/15.40_whip_mid_15.40s.png",
+      "label": "15.40 whip mid"
+    },
+    {
+      "id": "15.48_omni_land",
+      "t": 15.48,
+      "file": "logs/audit/15.48_omni_land_15.48s.png",
+      "label": "15.48 omni land"
+    },
+    {
+      "id": "17.46_whip_omni_lyria",
+      "t": 17.46,
+      "file": "logs/audit/17.46_whip_omni_lyria_17.46s.png",
+      "label": "17.46 whip omni lyria"
+    },
+    {
+      "id": "17.54_whip_mid",
+      "t": 17.54,
+      "file": "logs/audit/17.54_whip_mid_17.54s.png",
+      "label": "17.54 whip mid"
+    },
+    {
+      "id": "17.62_lyria_land",
+      "t": 17.62,
+      "file": "logs/audit/17.62_lyria_land_17.62s.png",
+      "label": "17.62 lyria land"
+    },
+    {
+      "id": "19.48_sweep_start",
+      "t": 19.48,
+      "file": "logs/audit/19.48_sweep_start_19.48s.png",
+      "label": "19.48 sweep start"
+    },
+    {
+      "id": "19.64_sweep_mid",
+      "t": 19.64,
+      "file": "logs/audit/19.64_sweep_mid_19.64s.png",
+      "label": "19.64 sweep mid"
+    },
+    {
+      "id": "19.82_hero_land",
+      "t": 19.82,
+      "file": "logs/audit/19.82_hero_land_19.82s.png",
+      "label": "19.82 hero land"
+    },
+    {
+      "id": "20.25_hero_glow",
+      "t": 20.25,
+      "file": "logs/audit/20.25_hero_glow_20.25s.png",
+      "label": "20.25 hero glow"
+    },
+    {
+      "id": "21.24_cta_in",
+      "t": 21.24,
+      "file": "logs/audit/21.24_cta_in_21.24s.png",
+      "label": "21.24 cta in"
+    },
+    {
+      "id": "22.86_end_settle",
+      "t": 22.86,
+      "file": "logs/audit/22.86_end_settle_22.86s.png",
+      "label": "22.86 end settle"
+    }
+  ]
+}

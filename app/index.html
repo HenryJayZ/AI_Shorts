@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1, maximum-scale=1" />
+  <title>Why Gemini AI hits different — 3D Short</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/node_modules/three/build/three.module.js",
+      "three/addons/": "/node_modules/three/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="gl" width="1080" height="1920"></canvas>
+
+    <div id="ui">
+      <!-- top bar: inside safe zone (top >= 200, left >= 60, right edge <= 900) -->
+      <header id="topbar">
+        <div class="brand">
+          <svg class="brand-star" viewBox="0 0 64 64" aria-hidden="true">
+            <defs>
+              <linearGradient id="starGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#9bdcff"/>
+                <stop offset="0.45" stop-color="#6d8bff"/>
+                <stop offset="1" stop-color="#ff7ad9"/>
+              </linearGradient>
+            </defs>
+            <path d="M32 2 C35 20 44 29 62 32 C44 35 35 44 32 62 C29 44 20 35 2 32 C20 29 29 20 32 2 Z" fill="url(#starGrad)"/>
+            <path d="M32 17 C34 27 37 30 47 32 C37 34 34 37 32 47 C30 37 27 34 17 32 C27 30 30 27 32 17 Z" fill="#ffffff" opacity="0.78"/>
+          </svg>
+          <span class="brand-text">GEMINI <span class="slash">//</span> UNPACKED</span>
+        </div>
+        <div id="act-indicator">
+          <span id="act-num">01</span><span class="sep">/</span><span id="act-name">THE HOOK</span>
+        </div>
+      </header>
+
+      <div id="progress">
+        <div id="progress-fill"></div>
+        <div id="progress-ticks"></div>
+      </div>
+
+      <div id="subline"><span id="subline-text">ONE AI · ZERO APP SWITCHING</span></div>
+
+      <div id="captions"></div>
+
+      <!-- closing marker appears under the star only in Act 4 -->
+      <div id="hero-kicker">
+        <span class="hero-kicker-dot"></span>
+        <span id="hero-kicker-text">ONE AI. EVERYTHING.</span>
+        <span class="hero-kicker-dot"></span>
+      </div>
+
+      <div id="fade"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+{
+  "frames": [
+    {
+      "label": "0.50s (opening)",
+      "t": 0.5,
+      "note": "hook tiles mid-collapse",
+      "file": "from_mp4_1_0.50s.png",
+      "width": 1080,
+      "height": 1920,
+      "mean_luma": 25.67,
+      "std_luma": 36.35,
+      "dark_fraction": 0.301,
+      "bytes": 1690096,
+      "non_blank": true
+    },
+    {
+      "label": "30% (6.90s)",
+      "t": 6.9,
+      "note": "Act 2 \u00b7 1M+ context",
+      "file": "from_mp4_2_6.90s.png",
+      "width": 1080,
+      "height": 1920,
+      "mean_luma": 30.87,
+      "std_luma": 41.25,
+      "dark_fraction": 0.306,
+      "bytes": 1659033,
+      "non_blank": true
+    },
+    {
+      "label": "70% (16.10s)",
+      "t": 16.1,
+      "note": "Act 3 \u00b7 Omni",
+      "file": "from_mp4_3_16.10s.png",
+      "width": 1080,
+      "height": 1920,
+      "mean_luma": 42.92,
+      "std_luma": 55.54,
+      "dark_fraction": 0.281,
+      "bytes": 1741244,
+      "non_blank": true
+    },
+    {
+      "label": "final 0.50s (22.50s)",
+      "t": 22.5,
+      "note": "Act 4 \u00b7 CTA settle / loop point",
+      "file": "from_mp4_4_22.50s.png",
+      "width": 1080,
+      "height": 1920,
+      "mean_luma": 32.68,
+      "std_luma": 47.23,
+      "dark_fraction": 0.269,
+      "bytes": 1734530,
+      "non_blank": true
+    }
+  ]
+}

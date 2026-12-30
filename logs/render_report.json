@@ -1,0 +1,127 @@
+{
+  "finishedAt": "2026-12-30T12:19:50.587Z",
+  "output": "/kaggle/working/output/gemini_short_final.mp4",
+  "test": false,
+  "framesRequested": 1380,
+  "durationTarget": 23,
+  "backend": {
+    "requested": "llvmpipe",
+    "used": "llvmpipe",
+    "mode": "llvmpipe",
+    "gpu": {
+      "vendor": "Google Inc. (Mesa)",
+      "renderer": "ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2)",
+      "maxSamples": 4,
+      "msaa": 4,
+      "maxAnisotropy": 16,
+      "webgl2": true
+    }
+  },
+  "benchmark": {
+    "averageFrameMs": 921,
+    "decision": "native 1080x1920 with MSAA 4x",
+    "supersample": false,
+    "renderScale": 1
+  },
+  "workers": 3,
+  "segments": [
+    {
+      "start": 0,
+      "count": 450,
+      "file": "seg_0.mp4"
+    },
+    {
+      "start": 450,
+      "count": 450,
+      "file": "seg_1.mp4"
+    },
+    {
+      "start": 900,
+      "count": 480,
+      "file": "seg_2.mp4"
+    }
+  ],
+  "timings": {
+    "benchmarkMs": null,
+    "renderEncodeMs": 735679,
+    "totalMs": 760823
+  },
+  "ffmpegVideoArgs": [
+    "-c:v",
+    "libx264",
+    "-profile:v",
+    "high",
+    "-level",
+    "4.2",
+    "-preset",
+    "slow",
+    "-crf",
+    "16",
+    "-pix_fmt",
+    "yuv420p",
+    "-r",
+    "60",
+    "-fps_mode",
+    "cfr",
+    "-g",
+    "30",
+    "-keyint_min",
+    "30",
+    "-sc_threshold",
+    "0",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-color_range",
+    "tv"
+  ],
+  "ffmpegAudioArgs": [
+    "-c:a",
+    "aac",
+    "-b:a",
+    "256k",
+    "-ar",
+    "48000",
+    "-ac",
+    "2"
+  ],
+  "file": {
+    "bytes": 38757204,
+    "sha256": "44b0a47a922a5fdff2592d0daa099ff5b7bfcf3caf13dae56229cc6622fd7045"
+  },
+  "probe": {
+    "format": {
+      "duration": "23.000000",
+      "size": "38757204",
+      "bit_rate": "13480766",
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2"
+    },
+    "video": {
+      "codec": "h264",
+      "profile": "High",
+      "level": 42,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "avg_frame_rate": "60/1",
+      "nb_frames": "1380",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "color_range": "tv",
+      "duration": "23.000000"
+    },
+    "audio": {
+      "codec": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "bit_rate": "267524",
+      "duration": "23.000000",
+      "profile": "LC"
+    }
+  }
+}

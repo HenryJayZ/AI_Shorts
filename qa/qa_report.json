@@ -1,0 +1,204 @@
+{
+  "final_path": "/kaggle/working/output/gemini_short_final.mp4",
+  "timeline": {
+    "duration": 23.0,
+    "fps": 60,
+    "frameCount": 1380
+  },
+  "file_bytes": 38757204,
+  "format": {
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": "23.000000",
+    "size": "38757204",
+    "bit_rate": "13480766",
+    "start_time": "0.000000",
+    "major_brand": null,
+    "compatible_brands": null
+  },
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "level": 42,
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "nb_frames": "1380",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "color_range": "tv",
+    "duration": "23.000000",
+    "start_time": "0.000000",
+    "bit_rate": "13199782",
+    "has_b_frames": 2
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "bit_rate": "267524",
+    "duration": "23.000000",
+    "start_time": "0.000000",
+    "nb_frames": "1080"
+  },
+  "nb_read_frames": 1380,
+  "sync": {
+    "video_duration": 23.0,
+    "audio_duration": 23.0,
+    "video_start": 0.0,
+    "audio_start": 0.0,
+    "duration_delta": 0.0,
+    "start_delta": 0.0,
+    "format_duration": 23.0,
+    "target_duration": 23.0
+  },
+  "keyframes": {
+    "count": 46,
+    "first": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "gap_min": 0.5,
+    "gap_max": 0.5,
+    "gaps": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "video_pts": {
+    "first": 0.0,
+    "last": 22.983333,
+    "packet_count": 1380,
+    "delta_last_first": 22.983333
+  },
+  "faststart": {
+    "boxes": [
+      "ftyp",
+      "moov",
+      "free",
+      "mdat"
+    ],
+    "moov_offset": 32,
+    "mdat_offset": 37975
+  },
+  "encoded_audio_loudness": {
+    "integrated_lufs": -14.0,
+    "true_peak_dbfs": -1.4,
+    "lra_lu": 1.8
+  },
+  "checks": [
+    {
+      "name": "file exists & non-zero",
+      "ok": true,
+      "detail": "38757204 bytes (36.96 MB)"
+    },
+    {
+      "name": "resolution 1080x1920",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "video codec h264 High",
+      "ok": true,
+      "detail": "h264 High level 42"
+    },
+    {
+      "name": "H.264 level 4.2",
+      "ok": true,
+      "detail": "level=42"
+    },
+    {
+      "name": "pixel format yuv420p",
+      "ok": true,
+      "detail": "yuv420p"
+    },
+    {
+      "name": "constant frame rate 60/1",
+      "ok": true,
+      "detail": "r=60/1 avg=60/1"
+    },
+    {
+      "name": "BT.709 color tags",
+      "ok": true,
+      "detail": "bt709/bt709/bt709 range=tv"
+    },
+    {
+      "name": "audio AAC 48 kHz stereo",
+      "ok": true,
+      "detail": "aac 48000Hz 2ch 267kbps"
+    },
+    {
+      "name": "exact frame count == timeline.frameCount",
+      "ok": true,
+      "detail": "decoded=1380, nb_frames=1380, expected=1380"
+    },
+    {
+      "name": "video duration == 23.000s (frame-locked)",
+      "ok": true,
+      "detail": "video=23.000000s format=23.000000s"
+    },
+    {
+      "name": "A/V drift < 0.05s",
+      "ok": true,
+      "detail": "stream duration delta=0.000 ms, start delta=0.000 ms"
+    },
+    {
+      "name": "GOP ~30 (keyframes every ~0.5s; IDR at segments)",
+      "ok": true,
+      "detail": "46 keyframes, gap min/max=0.500/0.500s"
+    },
+    {
+      "name": "faststart (moov before mdat)",
+      "ok": true,
+      "detail": "moov@32 < mdat@37975"
+    },
+    {
+      "name": "final AAC integrated loudness near -14 LUFS",
+      "ok": true,
+      "detail": "-14.0 LUFS, true peak -1.4 dBFS, LRA 1.8 LU"
+    },
+    {
+      "name": "final AAC true peak <= -1.0 dBFS",
+      "ok": true,
+      "detail": "-1.4 dBFS"
+    },
+    {
+      "name": "extracted frame 0.50s (opening) 1080x1920 & non-blank",
+      "ok": true,
+      "detail": "mean_luma=25.7 std=36.4 dark=0.301"
+    },
+    {
+      "name": "extracted frame 30% (6.90s) 1080x1920 & non-blank",
+      "ok": true,
+      "detail": "mean_luma=30.9 std=41.3 dark=0.306"
+    },
+    {
+      "name": "extracted frame 70% (16.10s) 1080x1920 & non-blank",
+      "ok": true,
+      "detail": "mean_luma=42.9 std=55.5 dark=0.281"
+    },
+    {
+      "name": "extracted frame final 0.50s (22.50s) 1080x1920 & non-blank",
+      "ok": true,
+      "detail": "mean_luma=32.7 std=47.2 dark=0.269"
+    }
+  ],
+  "all_passed": true
+}

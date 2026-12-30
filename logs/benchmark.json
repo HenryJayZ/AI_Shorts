@@ -1,0 +1,95 @@
+{
+  "backendRequested": "llvmpipe",
+  "backendUsed": "llvmpipe",
+  "mode": "llvmpipe",
+  "gpu": {
+    "vendor": "Google Inc. (Mesa)",
+    "renderer": "ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2)",
+    "maxSamples": 4,
+    "msaa": 4,
+    "maxAnisotropy": 16,
+    "webgl2": true
+  },
+  "bootMs": 11267,
+  "fontsOk": true,
+  "composer": {
+    "width": 1080,
+    "height": 1920,
+    "samples": 4,
+    "bloom": [
+      0.42,
+      0.48,
+      0.86
+    ]
+  },
+  "averageFrameMs": 921,
+  "averageFrameSec": 0.921,
+  "samples": [
+    {
+      "t": 2.9,
+      "ms": 522,
+      "bytes": 2976905
+    },
+    {
+      "t": 4.8,
+      "ms": 865,
+      "bytes": 2993051
+    },
+    {
+      "t": 7.1,
+      "ms": 768,
+      "bytes": 3030353
+    },
+    {
+      "t": 9.6,
+      "ms": 1091,
+      "bytes": 3063467
+    },
+    {
+      "t": 11.7,
+      "ms": 795,
+      "bytes": 3036332
+    },
+    {
+      "t": 14.05,
+      "ms": 1121,
+      "bytes": 3087924
+    },
+    {
+      "t": 15.9,
+      "ms": 717,
+      "bytes": 2995847
+    },
+    {
+      "t": 18.15,
+      "ms": 678,
+      "bytes": 3012117
+    },
+    {
+      "t": 20.5,
+      "ms": 1755,
+      "bytes": 3006849
+    },
+    {
+      "t": 22.5,
+      "ms": 898,
+      "bytes": 2967860
+    }
+  ],
+  "nativeResolution": [
+    1080,
+    1920
+  ],
+  "targetResolution": [
+    1080,
+    1920
+  ],
+  "fps": 60,
+  "supersample": false,
+  "renderScale": 1,
+  "renderResolution": [
+    1080,
+    1920
+  ],
+  "decision": "native 1080x1920 with MSAA 4x"
+}

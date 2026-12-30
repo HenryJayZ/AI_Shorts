@@ -1,0 +1,31 @@
+{
+  "sampleRate": 48000,
+  "channels": 2,
+  "duration": 23.0,
+  "frameCount": 1380,
+  "voiceActiveRmsDb": -16.19,
+  "rawMixPeak": 0.9333,
+  "musicStemPeak": 4.952,
+  "sfxStemPeak": 1.0,
+  "loudnormPass1": {
+    "input_i": "-15.58",
+    "input_tp": "-0.59",
+    "input_lra": "4.00",
+    "input_thresh": "-25.81",
+    "output_i": "-14.00",
+    "output_tp": "-1.50",
+    "output_lra": "1.50",
+    "output_thresh": "-24.22",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.00"
+  },
+  "masterMeasured": {
+    "input_i": -14.23,
+    "input_tp": -1.5,
+    "input_lra": 3.9
+  },
+  "duckMusicMin": 0.38,
+  "duckMusicMax": 1.0,
+  "targetDuration": 23.0,
+  "masterDuration": 23.0
+}

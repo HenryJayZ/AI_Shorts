@@ -1,0 +1,1117 @@
+{
+  "title": "Why Gemini AI hits different.",
+  "fps": 60,
+  "duration": 23.0,
+  "frameCount": 1380,
+  "tailSeconds": 0.8,
+  "voiceDuration": 22.2,
+  "endOfSpeech": 21.8555,
+  "tts": {
+    "engine": {
+      "engine": "edge-tts",
+      "voice": "en-US-AndrewNeural",
+      "rate": "+8%",
+      "pitch": "+0Hz",
+      "license": "Microsoft Edge neural TTS (edge-tts client, LGPL-3.0)"
+    },
+    "fallbackUsed": false,
+    "fallbackReason": null
+  },
+  "acts": [
+    {
+      "id": 1,
+      "key": "hook",
+      "label": "THE HOOK",
+      "start": 0.0,
+      "end": 2.021
+    },
+    {
+      "id": 2,
+      "key": "core",
+      "label": "MULTIMODAL CORE",
+      "start": 2.021,
+      "end": 12.347
+    },
+    {
+      "id": 3,
+      "key": "create",
+      "label": "CREATOR STACK",
+      "start": 12.347,
+      "end": 19.442
+    },
+    {
+      "id": 4,
+      "key": "hero",
+      "label": "ONE AI. EVERYTHING.",
+      "start": 19.442,
+      "end": 23.0
+    }
+  ],
+  "words": [
+    {
+      "i": 0,
+      "text": "One",
+      "display": "One",
+      "norm": "one",
+      "start": 0.1,
+      "end": 0.3315,
+      "dur": 0.2315
+    },
+    {
+      "i": 1,
+      "text": "AI",
+      "display": "AI.",
+      "norm": "ai",
+      "start": 0.343,
+      "end": 0.7365,
+      "dur": 0.3935
+    },
+    {
+      "i": 2,
+      "text": "Not",
+      "display": "Not",
+      "norm": "not",
+      "start": 1.0685,
+      "end": 1.3,
+      "dur": 0.2315
+    },
+    {
+      "i": 3,
+      "text": "five",
+      "display": "five",
+      "norm": "five",
+      "start": 1.3116,
+      "end": 1.5894,
+      "dur": 0.2778
+    },
+    {
+      "i": 4,
+      "text": "apps",
+      "display": "apps.",
+      "norm": "apps",
+      "start": 1.6009,
+      "end": 1.925,
+      "dur": 0.3241
+    },
+    {
+      "i": 5,
+      "text": "Gemini",
+      "display": "Gemini",
+      "norm": "gemini",
+      "start": 2.2607,
+      "end": 2.6426,
+      "dur": 0.3819
+    },
+    {
+      "i": 6,
+      "text": "Live",
+      "display": "Live",
+      "norm": "live",
+      "start": 2.6542,
+      "end": 2.9435,
+      "dur": 0.2893
+    },
+    {
+      "i": 7,
+      "text": "talks",
+      "display": "talks",
+      "norm": "talks",
+      "start": 2.9551,
+      "end": 3.2213,
+      "dur": 0.2662
+    },
+    {
+      "i": 8,
+      "text": "with",
+      "display": "with",
+      "norm": "with",
+      "start": 3.2329,
+      "end": 3.3602,
+      "dur": 0.1273
+    },
+    {
+      "i": 9,
+      "text": "you",
+      "display": "you",
+      "norm": "you",
+      "start": 3.3718,
+      "end": 3.4643,
+      "dur": 0.0925
+    },
+    {
+      "i": 10,
+      "text": "in",
+      "display": "in",
+      "norm": "in",
+      "start": 3.4759,
+      "end": 3.5917,
+      "dur": 0.1158
+    },
+    {
+      "i": 11,
+      "text": "real",
+      "display": "real",
+      "norm": "real",
+      "start": 3.6033,
+      "end": 3.8232,
+      "dur": 0.2199
+    },
+    {
+      "i": 12,
+      "text": "time",
+      "display": "time —",
+      "norm": "time",
+      "start": 3.8347,
+      "end": 4.1009,
+      "dur": 0.2662
+    },
+    {
+      "i": 13,
+      "text": "voice",
+      "display": "voice,",
+      "norm": "voice",
+      "start": 4.1241,
+      "end": 4.5755,
+      "dur": 0.4514
+    },
+    {
+      "i": 14,
+      "text": "camera",
+      "display": "camera,",
+      "norm": "camera",
+      "start": 4.6102,
+      "end": 5.0152,
+      "dur": 0.405
+    },
+    {
+      "i": 15,
+      "text": "screen",
+      "display": "screen",
+      "norm": "screen",
+      "start": 5.1542,
+      "end": 5.3972,
+      "dur": 0.243
+    },
+    {
+      "i": 16,
+      "text": "share",
+      "display": "share.",
+      "norm": "share",
+      "start": 5.4088,
+      "end": 5.7907,
+      "dur": 0.3819
+    },
+    {
+      "i": 17,
+      "text": "One",
+      "display": "One",
+      "norm": "one",
+      "start": 6.1264,
+      "end": 6.3926,
+      "dur": 0.2662
+    },
+    {
+      "i": 18,
+      "text": "million",
+      "display": "million",
+      "norm": "million",
+      "start": 6.4042,
+      "end": 6.682,
+      "dur": 0.2778
+    },
+    {
+      "i": 19,
+      "text": "tokens",
+      "display": "tokens",
+      "norm": "tokens",
+      "start": 6.6935,
+      "end": 7.1102,
+      "dur": 0.4167
+    },
+    {
+      "i": 20,
+      "text": "of",
+      "display": "of",
+      "norm": "of",
+      "start": 7.1217,
+      "end": 7.2143,
+      "dur": 0.0926
+    },
+    {
+      "i": 21,
+      "text": "context",
+      "display": "context",
+      "norm": "context",
+      "start": 7.2259,
+      "end": 7.7467,
+      "dur": 0.5208
+    },
+    {
+      "i": 22,
+      "text": "swallows",
+      "display": "swallows",
+      "norm": "swallows",
+      "start": 7.7583,
+      "end": 8.1982,
+      "dur": 0.4399
+    },
+    {
+      "i": 23,
+      "text": "entire",
+      "display": "entire",
+      "norm": "entire",
+      "start": 8.2097,
+      "end": 8.7074,
+      "dur": 0.4977
+    },
+    {
+      "i": 24,
+      "text": "codebases",
+      "display": "codebases",
+      "norm": "codebases",
+      "start": 8.719,
+      "end": 9.3672,
+      "dur": 0.6482
+    },
+    {
+      "i": 25,
+      "text": "and",
+      "display": "and",
+      "norm": "and",
+      "start": 9.3787,
+      "end": 9.4366,
+      "dur": 0.0579
+    },
+    {
+      "i": 26,
+      "text": "docs",
+      "display": "docs,",
+      "norm": "docs",
+      "start": 9.4482,
+      "end": 9.9111,
+      "dur": 0.4629
+    },
+    {
+      "i": 27,
+      "text": "and",
+      "display": "and",
+      "norm": "and",
+      "start": 10.131,
+      "end": 10.2352,
+      "dur": 0.1042
+    },
+    {
+      "i": 28,
+      "text": "it",
+      "display": "it",
+      "norm": "it",
+      "start": 10.2468,
+      "end": 10.3509,
+      "dur": 0.1041
+    },
+    {
+      "i": 29,
+      "text": "plugs",
+      "display": "plugs",
+      "norm": "plugs",
+      "start": 10.3625,
+      "end": 10.7097,
+      "dur": 0.3472
+    },
+    {
+      "i": 30,
+      "text": "straight",
+      "display": "straight",
+      "norm": "straight",
+      "start": 10.7213,
+      "end": 11.0222,
+      "dur": 0.3009
+    },
+    {
+      "i": 31,
+      "text": "into",
+      "display": "into",
+      "norm": "into",
+      "start": 11.0338,
+      "end": 11.1842,
+      "dur": 0.1504
+    },
+    {
+      "i": 32,
+      "text": "Google",
+      "display": "Google",
+      "norm": "google",
+      "start": 11.1958,
+      "end": 11.5083,
+      "dur": 0.3125
+    },
+    {
+      "i": 33,
+      "text": "Workspace",
+      "display": "Workspace.",
+      "norm": "workspace",
+      "start": 11.5199,
+      "end": 12.1912,
+      "dur": 0.6713
+    },
+    {
+      "i": 34,
+      "text": "Need",
+      "display": "Need",
+      "norm": "need",
+      "start": 12.5268,
+      "end": 12.7467,
+      "dur": 0.2199
+    },
+    {
+      "i": 35,
+      "text": "visuals",
+      "display": "visuals?",
+      "norm": "visuals",
+      "start": 12.7583,
+      "end": 13.3023,
+      "dur": 0.544
+    },
+    {
+      "i": 36,
+      "text": "Nano",
+      "display": "Nano",
+      "norm": "nano",
+      "start": 13.638,
+      "end": 14.0199,
+      "dur": 0.3819
+    },
+    {
+      "i": 37,
+      "text": "Banana",
+      "display": "Banana",
+      "norm": "banana",
+      "start": 14.0315,
+      "end": 14.3672,
+      "dur": 0.3357
+    },
+    {
+      "i": 38,
+      "text": "nails",
+      "display": "nails",
+      "norm": "nails",
+      "start": 14.3787,
+      "end": 14.6796,
+      "dur": 0.3009
+    },
+    {
+      "i": 39,
+      "text": "images",
+      "display": "images.",
+      "norm": "images",
+      "start": 14.6912,
+      "end": 15.1657,
+      "dur": 0.4745
+    },
+    {
+      "i": 40,
+      "text": "Omni",
+      "display": "Omni",
+      "norm": "omni",
+      "start": 15.5014,
+      "end": 15.8717,
+      "dur": 0.3703
+    },
+    {
+      "i": 41,
+      "text": "makes",
+      "display": "makes",
+      "norm": "makes",
+      "start": 15.8833,
+      "end": 16.1611,
+      "dur": 0.2778
+    },
+    {
+      "i": 42,
+      "text": "video",
+      "display": "video",
+      "norm": "video",
+      "start": 16.1727,
+      "end": 16.5199,
+      "dur": 0.3472
+    },
+    {
+      "i": 43,
+      "text": "with",
+      "display": "with",
+      "norm": "with",
+      "start": 16.5315,
+      "end": 16.6588,
+      "dur": 0.1273
+    },
+    {
+      "i": 44,
+      "text": "synced",
+      "display": "synced",
+      "norm": "synced",
+      "start": 16.6704,
+      "end": 16.925,
+      "dur": 0.2546
+    },
+    {
+      "i": 45,
+      "text": "audio",
+      "display": "audio.",
+      "norm": "audio",
+      "start": 16.9366,
+      "end": 17.3185,
+      "dur": 0.3819
+    },
+    {
+      "i": 46,
+      "text": "Lyria",
+      "display": "Lyria",
+      "norm": "lyria",
+      "start": 17.6542,
+      "end": 18.1287,
+      "dur": 0.4745
+    },
+    {
+      "i": 47,
+      "text": "3",
+      "display": "3",
+      "norm": "3",
+      "start": 18.1403,
+      "end": 18.3718,
+      "dur": 0.2315
+    },
+    {
+      "i": 48,
+      "text": "scores",
+      "display": "scores",
+      "norm": "scores",
+      "start": 18.3833,
+      "end": 18.719,
+      "dur": 0.3357
+    },
+    {
+      "i": 49,
+      "text": "the",
+      "display": "the",
+      "norm": "the",
+      "start": 18.7305,
+      "end": 18.8,
+      "dur": 0.0695
+    },
+    {
+      "i": 50,
+      "text": "music",
+      "display": "music.",
+      "norm": "music",
+      "start": 18.8116,
+      "end": 19.2167,
+      "dur": 0.4051
+    },
+    {
+      "i": 51,
+      "text": "That's",
+      "display": "That's",
+      "norm": "that's",
+      "start": 19.5523,
+      "end": 19.7722,
+      "dur": 0.2199
+    },
+    {
+      "i": 52,
+      "text": "why",
+      "display": "why",
+      "norm": "why",
+      "start": 19.7838,
+      "end": 19.9227,
+      "dur": 0.1389
+    },
+    {
+      "i": 53,
+      "text": "Gemini",
+      "display": "Gemini",
+      "norm": "gemini",
+      "start": 19.9342,
+      "end": 20.3162,
+      "dur": 0.382
+    },
+    {
+      "i": 54,
+      "text": "hits",
+      "display": "hits",
+      "norm": "hits",
+      "start": 20.3278,
+      "end": 20.513,
+      "dur": 0.1852
+    },
+    {
+      "i": 55,
+      "text": "different",
+      "display": "different.",
+      "norm": "different",
+      "start": 20.5245,
+      "end": 20.8949,
+      "dur": 0.3704
+    },
+    {
+      "i": 56,
+      "text": "Try",
+      "display": "Try",
+      "norm": "try",
+      "start": 21.2305,
+      "end": 21.4967,
+      "dur": 0.2662
+    },
+    {
+      "i": 57,
+      "text": "it",
+      "display": "it",
+      "norm": "it",
+      "start": 21.5083,
+      "end": 21.5893,
+      "dur": 0.081
+    },
+    {
+      "i": 58,
+      "text": "now",
+      "display": "now.",
+      "norm": "now",
+      "start": 21.6009,
+      "end": 21.8555,
+      "dur": 0.2546
+    }
+  ],
+  "captions": [
+    {
+      "i": 0,
+      "wordIndices": [
+        0,
+        1
+      ],
+      "start": -0.3,
+      "end": 1.008,
+      "style": "hook",
+      "text": "One AI."
+    },
+    {
+      "i": 1,
+      "wordIndices": [
+        2,
+        3,
+        4
+      ],
+      "start": 1.008,
+      "end": 2.201,
+      "style": "hook",
+      "text": "Not five apps."
+    },
+    {
+      "i": 2,
+      "wordIndices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "start": 2.201,
+      "end": 3.416,
+      "style": "core",
+      "text": "Gemini Live talks with you"
+    },
+    {
+      "i": 3,
+      "wordIndices": [
+        10,
+        11,
+        12
+      ],
+      "start": 3.416,
+      "end": 4.064,
+      "style": "core",
+      "text": "in real time —"
+    },
+    {
+      "i": 4,
+      "wordIndices": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "start": 4.064,
+      "end": 6.066,
+      "style": "core",
+      "text": "voice, camera, screen share."
+    },
+    {
+      "i": 5,
+      "wordIndices": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "start": 6.066,
+      "end": 7.698,
+      "style": "core",
+      "text": "One million tokens of context"
+    },
+    {
+      "i": 6,
+      "wordIndices": [
+        22,
+        23,
+        24
+      ],
+      "start": 7.698,
+      "end": 9.319,
+      "style": "core",
+      "text": "swallows entire codebases"
+    },
+    {
+      "i": 7,
+      "wordIndices": [
+        25,
+        26
+      ],
+      "start": 9.319,
+      "end": 10.071,
+      "style": "core",
+      "text": "and docs,"
+    },
+    {
+      "i": 8,
+      "wordIndices": [
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "start": 10.071,
+      "end": 11.136,
+      "style": "core",
+      "text": "and it plugs straight into"
+    },
+    {
+      "i": 9,
+      "wordIndices": [
+        32,
+        33
+      ],
+      "start": 11.136,
+      "end": 12.467,
+      "style": "core",
+      "text": "Google Workspace."
+    },
+    {
+      "i": 10,
+      "wordIndices": [
+        34,
+        35
+      ],
+      "start": 12.467,
+      "end": 13.578,
+      "style": "create",
+      "text": "Need visuals?"
+    },
+    {
+      "i": 11,
+      "wordIndices": [
+        36,
+        37
+      ],
+      "start": 13.578,
+      "end": 14.319,
+      "style": "create",
+      "text": "Nano Banana"
+    },
+    {
+      "i": 12,
+      "wordIndices": [
+        38,
+        39
+      ],
+      "start": 14.319,
+      "end": 15.441,
+      "style": "create",
+      "text": "nails images."
+    },
+    {
+      "i": 13,
+      "wordIndices": [
+        40,
+        41,
+        42
+      ],
+      "start": 15.441,
+      "end": 16.472,
+      "style": "create",
+      "text": "Omni makes video"
+    },
+    {
+      "i": 14,
+      "wordIndices": [
+        43,
+        44,
+        45
+      ],
+      "start": 16.472,
+      "end": 17.594,
+      "style": "create",
+      "text": "with synced audio."
+    },
+    {
+      "i": 15,
+      "wordIndices": [
+        46,
+        47
+      ],
+      "start": 17.594,
+      "end": 18.323,
+      "style": "create",
+      "text": "Lyria 3"
+    },
+    {
+      "i": 16,
+      "wordIndices": [
+        48,
+        49,
+        50
+      ],
+      "start": 18.323,
+      "end": 19.492,
+      "style": "create",
+      "text": "scores the music."
+    },
+    {
+      "i": 17,
+      "wordIndices": [
+        51,
+        52,
+        53
+      ],
+      "start": 19.492,
+      "end": 20.268,
+      "style": "closing",
+      "text": "That's why Gemini"
+    },
+    {
+      "i": 18,
+      "wordIndices": [
+        54,
+        55
+      ],
+      "start": 20.268,
+      "end": 21.171,
+      "style": "closing",
+      "text": "hits different."
+    },
+    {
+      "i": 19,
+      "wordIndices": [
+        56,
+        57,
+        58
+      ],
+      "start": 21.171,
+      "end": 23.0,
+      "style": "cta",
+      "text": "Try it now."
+    }
+  ],
+  "beats": {
+    "hookAssembleStart": 0.22,
+    "hookBurst": 0.92,
+    "hero0": 2.481,
+    "hero1": 6.236,
+    "hero2": 11.176,
+    "nanoHero": 13.418,
+    "omniHero": 15.401,
+    "lyriaHero": 17.554,
+    "act4Hero": 19.782,
+    "cta": 21.2,
+    "cardSwitches": [
+      {
+        "from": 0,
+        "to": 1,
+        "start": 5.676,
+        "end": 6.276
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "start": 10.616,
+        "end": 11.216
+      }
+    ],
+    "whipCuts": [
+      {
+        "id": "nano",
+        "start": 15.251,
+        "end": 15.441
+      },
+      {
+        "id": "omni",
+        "start": 17.404,
+        "end": 17.594
+      },
+      {
+        "id": "hero",
+        "start": 19.442,
+        "end": 19.782
+      }
+    ]
+  },
+  "audioEvents": {
+    "impacts": [
+      {
+        "t": 0.92,
+        "strength": 1.0,
+        "label": "hook_burst"
+      },
+      {
+        "t": 2.481,
+        "strength": 0.62,
+        "label": "card_live"
+      },
+      {
+        "t": 6.236,
+        "strength": 0.66,
+        "label": "card_context"
+      },
+      {
+        "t": 11.176,
+        "strength": 0.66,
+        "label": "card_workspace"
+      },
+      {
+        "t": 13.418,
+        "strength": 0.84,
+        "label": "cut_nano"
+      },
+      {
+        "t": 15.401,
+        "strength": 0.86,
+        "label": "cut_omni"
+      },
+      {
+        "t": 17.554,
+        "strength": 0.86,
+        "label": "cut_lyria"
+      },
+      {
+        "t": 19.782,
+        "strength": 0.96,
+        "label": "hero_pullback"
+      },
+      {
+        "t": 21.2,
+        "strength": 0.7,
+        "label": "cta"
+      }
+    ],
+    "chimes": [
+      {
+        "t": 0.89,
+        "strength": 0.85,
+        "notes": [
+          0,
+          4,
+          7,
+          11
+        ],
+        "base": 587.33,
+        "label": "star_assemble"
+      },
+      {
+        "t": 2.441,
+        "strength": 0.72,
+        "notes": [
+          0,
+          4,
+          9,
+          12
+        ],
+        "base": 523.25,
+        "label": "card_live"
+      },
+      {
+        "t": 6.196,
+        "strength": 0.74,
+        "notes": [
+          0,
+          5,
+          9,
+          14
+        ],
+        "base": 493.88,
+        "label": "card_context"
+      },
+      {
+        "t": 11.136000000000001,
+        "strength": 0.76,
+        "notes": [
+          0,
+          4,
+          7,
+          14
+        ],
+        "base": 440.0,
+        "label": "card_workspace"
+      },
+      {
+        "t": 13.398,
+        "strength": 0.62,
+        "notes": [
+          0,
+          4,
+          7,
+          12
+        ],
+        "base": 659.25,
+        "label": "nano"
+      },
+      {
+        "t": 15.381,
+        "strength": 0.62,
+        "notes": [
+          0,
+          5,
+          12,
+          16
+        ],
+        "base": 587.33,
+        "label": "omni"
+      },
+      {
+        "t": 17.534,
+        "strength": 0.65,
+        "notes": [
+          0,
+          4,
+          7,
+          11,
+          14
+        ],
+        "base": 698.46,
+        "label": "lyria"
+      },
+      {
+        "t": 19.762,
+        "strength": 0.92,
+        "notes": [
+          0,
+          4,
+          7,
+          11,
+          16
+        ],
+        "base": 587.33,
+        "label": "hero_reveal"
+      },
+      {
+        "t": 21.22,
+        "strength": 0.58,
+        "notes": [
+          0,
+          7,
+          12,
+          16
+        ],
+        "base": 783.99,
+        "label": "cta"
+      }
+    ],
+    "whooshes": [
+      {
+        "t": 2.321,
+        "dur": 0.46,
+        "strength": 0.72,
+        "pan": "LR",
+        "label": "into_core"
+      },
+      {
+        "t": 5.976,
+        "dur": 0.38,
+        "strength": 0.58,
+        "pan": "LR",
+        "label": "card_live_to_context"
+      },
+      {
+        "t": 10.916,
+        "dur": 0.38,
+        "strength": 0.58,
+        "pan": "RL",
+        "label": "card_context_to_workspace"
+      },
+      {
+        "t": 13.058,
+        "dur": 0.42,
+        "strength": 0.72,
+        "pan": "LR",
+        "label": "core_to_nano"
+      },
+      {
+        "t": 15.346,
+        "dur": 0.23,
+        "strength": 0.9,
+        "pan": "LR",
+        "label": "whip_nano_omni"
+      },
+      {
+        "t": 17.499,
+        "dur": 0.23,
+        "strength": 0.9,
+        "pan": "LR",
+        "label": "whip_omni_lyria"
+      },
+      {
+        "t": 19.632,
+        "dur": 0.4,
+        "strength": 0.88,
+        "pan": "RL",
+        "label": "whip_lyria_hero"
+      }
+    ],
+    "risers": [
+      {
+        "start": 1.231,
+        "end": 2.321,
+        "strength": 0.66,
+        "label": "riser_into_core"
+      },
+      {
+        "start": 10.076,
+        "end": 11.056,
+        "strength": 0.56,
+        "label": "riser_to_workspace"
+      },
+      {
+        "start": 12.447,
+        "end": 13.238,
+        "strength": 0.62,
+        "label": "riser_into_creator"
+      },
+      {
+        "start": 14.761,
+        "end": 15.291,
+        "strength": 0.5,
+        "label": "riser_to_omni"
+      },
+      {
+        "start": 16.914,
+        "end": 17.444,
+        "strength": 0.54,
+        "label": "riser_to_lyria"
+      },
+      {
+        "start": 18.762,
+        "end": 19.662,
+        "strength": 0.78,
+        "label": "riser_into_hero"
+      }
+    ]
+  }
+}
