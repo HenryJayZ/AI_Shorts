@@ -62,7 +62,7 @@ Everything is synthesized at 48 kHz stereo with numpy/scipy — no downloads, no
 - **Mastering**: two-pass FFmpeg `loudnorm=I=-14:TP=-1.5:LRA=11:linear=true`, trimmed/padded to exactly 23.000 s → `audio/master_audio.wav` (24-bit PCM, 48 kHz stereo). Independent `ebur128=peak=true` confirms **−14.0 LUFS / −1.5 dBFS**; report in `audio/audio_report.json`.
 - **Audio-reactive visuals**: per-frame RMS envelope extracted from the final master into `data/envelope.json` (`values`, `slow`, `raw` @60 fps) and used by star halo/rings/particles, card pulses, Omni rings and Lyria bars.
 
-**TTS fallback**: `scripts/tts_synth.py` retries edge-tts 3× with delay. On total failure it installs `kokoro-onnx` + `soundfile` into `.pydeps`, downloads the Apache-2.0/MIT Kokoro v1.0 ONNX model/voices into `assets/models/`, synthesizes with `am_michael` at speed 1.08, converts to mp3 and estimates character-weighted WordBoundary timings. (Not triggered; edge-tts succeeded on attempt 1 with 59/59 boundaries.)
+**TTS fallback**: `scripts/tts_synth.py` retries edge-tts 3× with delay. On total failure it installs `kokoro-onnx` + `soundfile` into `.pydeps`, downloads the Apache-2.0/MIT Kokoro v1.0 ONNX model/voices into `assets/models/`, synthesizes with `am_michael` at speed 1.08, converts to mp3 and estimates character-weighted WordBoundary timings. (Not triggered and **untested** — edge-tts succeeded on attempt 1 with 59/59 boundaries; Kokoro compatibility with Python 3.14.7 is unverified, smoke-test before relying on it.)
 
 ---
 

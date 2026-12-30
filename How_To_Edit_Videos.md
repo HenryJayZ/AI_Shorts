@@ -115,7 +115,7 @@ gemini_short/                         # project root (this playbook lives here)
 ├── .cache/ms-playwright/             # Chromium headless shell (reinstall after restore, §6.14)
 ├── .pydeps/                          # pip --target installs: edge-tts 7.4.3, playwright 1.66.1, deps
 └── node_modules/                     # npm ci output (reinstall after restore, §6.14)
-../output/                            # deliverables (sibling of project root)
+../output/                            # deliverables (sibling of project root; = ./output/ from workspace root)
 ├── gemini_short_final.mp4            # 38,757,204 B, sha256 44b0a47a922a5fdf…fd7045
 ├── gemini_short_compressed_1080p.mp4 # 12,067,383 B (CRF23 derivative)
 ├── gemini_short_360p_preview.mp4     # 1,053,871 B (360x640 CRF30)
@@ -178,6 +178,9 @@ Duration is then measured with `ffprobe` (never trusted from the MP3 header alon
    voice `am_michael`, `speed=1.08`, `lang="en-us"`; converts to 48 kHz mono MP3 160 kbps via FFmpeg;
    estimates boundaries with character-weighted durations (`len(word)^0.72`, 0.08 s gaps, 0.22 s at sentence ends),
    flagged `"estimated": true`. Downstream contract (MP3 + boundaries JSON) is identical.
+   ⚠️ **Untested in the shipped run:** edge-tts succeeded on attempt 1, so this fallback was never executed.
+   Its compatibility with Python 3.14.7 is unverified — check the installed `kokoro-onnx` release's
+   `requires_python` and smoke-test it in an isolated env before relying on it when edge-tts flakes out.
 
 CLI equivalent for a one-off test (same parameters):
 
@@ -256,7 +259,7 @@ ffmpeg -y -hide_banner -nostats -i audio/mix_raw.wav \
   -ar 48000 -ac 2 -c:a pcm_s24le audio/master_audio.wav
 ```
 
-Verified results: master re-measure **−14.23 LUFS / −1.5 dBTP / LRA 3.9**; independent `ebur128=peak=true` scan of the WAV **−14.0 LUFS / −1.5 dBFS**; encoded MP4 AAC **−14.0 LUFS / −1.4 dBFS / LRA 1.8**. Note pass 1 reported `normalization_type: dynamic` despite `linear=true` — always re-measure the master, never trust the request (§6.16).
+Verified results: master re-measure **−14.23 LUFS / −1.5 dBTP / LRA 3.9**; independent `ebur128=peak=true` scan of the WAV **−14.0 LUFS / −1.5 dBFS**; encoded MP4 AAC **−14.0 LUFS / −1.4 dBFS / LRA 1.8**. Note pass 1 reported `normalization_type: dynamic` despite `linear=true`: lifting −15.58 → −14 LUFS needs +1.58 dB, which would push the −0.59 dBTP peak to +0.99 dBTP — past the −1.5 ceiling — so linear gain alone cannot satisfy both targets. To keep it truly linear, add a gentle peak limiter before pass 1 (or accept dynamic normalization and re-measure). Always re-measure the master, never trust the request (§6.16).
 
 ---
 
@@ -335,10 +338,9 @@ Caption rules (verified in `main.js` + `style.css`):
 
 ### 3.5 Act HUD switching (verified behaviour + the fix to keep)
 
-`actAt(t)` picks the last act with `start <= t`; the header (`01 / THE HOOK` …) and progress ticks derive from `timeline.acts`.
-Subline phases (`SUBS` in `main.js`) switch at hero-relative times (e.g. `hero1−0.22`, `omniHero−0.10`).
-**Polish rule (mandatory for future videos, §6.18):** tie act-header *and* subline switches strictly to
-`timeline.acts[].end` / next-act `start` — never to a hero time — so the header cannot flip while the previous act is still speaking.
+`actAt(t)` picks the last act with `start <= t`; the header (`01 / THE HOOK` …) and progress ticks derive from `timeline.acts` — the act header is already act-boundary-locked.
+Subline phases (`SUBS` in `main.js`) are a separate intra-act layer and switch at hero-relative times (e.g. `hero1−0.22`, `omniHero−0.10`) by design, so sublines can anticipate a hero landing inside the same act.
+**Polish rule (mandatory for future videos, §6.18):** keep the *act header* tied strictly to `data/timeline.json` `acts[].end` / next-act `start` — never to a hero time — so the header cannot flip while the previous act is still speaking. Do not conflate the header with intra-act `SUBS` phases.
 
 ---
 
@@ -531,21 +533,23 @@ Every item below really happened in this run. Root cause → exact fix that work
     Root cause: `baseY` was scoped inside `createLyria()` but referenced in `createCreatorStack.update`.
     *Fix:* `const baseY = lyria.baseY;` at the top of the Lyria visibility block. Lesson: run all 10 keyframes before the full render — this is exactly what the gate is for.
 16. **Loudnorm `linear=true` still reported `normalization_type: dynamic`** (pass 1: I=−15.58, TP=−0.59, offset −0.00).
-    *Fix:* none needed — re-measured master (−14.23 LUFS) and final AAC (−14.0 LUFS) independently with `ebur128`.
+    Root cause: reaching −14 LUFS needs +1.58 dB of gain, which would push the −0.59 dBTP peak to +0.99 dBTP — beyond the −1.5 dBTP ceiling — so pure linear gain cannot satisfy both targets and FFmpeg falls back to dynamic normalization.
+    *Fix:* none needed for the shipped master — re-measured master (−14.23 LUFS) and final AAC (−14.0 LUFS) independently with `ebur128`.
+    For future runs, add a gentle peak limiter before pass 1 if truly linear normalization is required.
     Lesson: loudnorm pass-1 JSON is a measurement, not a guarantee; always verify the master and the encoded file.
 17. **Outgoing cards peeking during transitions** (audit stills at 5.85 s, 12.55 s, 15.32 s, 19.64 s showed card edges entering/leaving frame edges).
     Mitigated by strict visibility windows (§3.4) but whip midpoints will always show partial objects — that is correct whip-pan language.
     **Polish rule for future videos (mandatory):** hide, fade, or clear outgoing 3D cards outside the active frustum during whip-pans
     so card edges never peek into the next shot as static slivers — end the outgoing window at whip start, or fade opacity to 0 across the whip.
-18. **Act-header timing risk:** subline phases switch at hero-relative times (`hero−0.22` etc.), which can flip labels while the previous act is still speaking.
-    **Polish rule for future videos (mandatory):** tie act-header/HUD label switches strictly to `timings.json` act end timestamps
-    (`acts[i].end == acts[i+1].start`) so headers never flip early. Progress ticks already use act starts — keep that.
+18. **Act-header timing risk (clarified):** the act header already derives from `data/timeline.json` acts via `actAt(t)` and cannot flip early.
+    The hero-relative switches are the separate intra-act `SUBS` subline phases (`hero−0.22` etc. in `main.js`), which are intentional.
+    **Polish rule for future videos (mandatory):** keep act-header switches tied strictly to `data/timeline.json` act end timestamps
+    (`acts[i].end == acts[i+1].start`) so headers never flip early; do not tie the header to hero times. Progress ticks already use act starts — keep that.
 19. **Benign warnings not to chase:** `KHR_parallel_shader_compile extension not supported` (llvmpipe) with `__diag.errors = []`;
     Pillow `getdata()` deprecation in `qa_final.py` (fixed via histogram); contact-sheet header overlap at 2 columns (fixed: 21 px title + shorter text);
     AAC priming makes re-encoded previews 23.018 s vs master 23.000 s (inaudible; master itself is exact).
-20. **GitHub auth split-brain:** `gh auth status` reports *No token* and `GH_TOKEN`/`GITHUB_TOKEN` are unset, yet `/root/.git-credentials`
-    contains one `github.com` credential (user `x-access-token`, 75-byte file) usable by `git` via `credential.helper=store`.
-    *Fix:* push with plain `git` (credential helper), not `gh`; never print the credential file. See §7.4 for the push recipe used.
+20. **GitHub auth split-brain:** `gh` CLI auth and `git` credential-helper auth are independent — one can be unauthenticated while the other can still push.
+    *Fix:* push with plain `git` (credential helper), not `gh`; never print, commit, or document credential files, usernames, or token details. See §7.4 for the push recipe used.
 
 ---
 
@@ -592,7 +596,8 @@ Everything else (server, browser launcher, capture loop, QA) stays byte-identica
 
 ```text
 ROLE: You are an autonomous 3D motion-graphics engineer. Build, verify, debug, render, mux and
-inspect end-to-end until a polished, upload-ready vertical Short exists at ./output/<name>_final.mp4.
+inspect end-to-end until a polished, upload-ready vertical Short exists at ./output/<name>_final.mp4
+(./output/ from the workspace root; ../output/ relative to the gemini_short project root).
 Read ./How_To_Edit_Videos.md first and follow every rule in it (audio-first timeline, deterministic
 renderAtTime capture, local HTTP server with Range support, keyframe QA gate before full render,
 exact FFmpeg recipe in section 5). Do not use requestAnimationFrame or wall clocks for capture.
@@ -630,10 +635,10 @@ git remote add origin https://github.com/<owner>/<repo>.git
 git push -u origin main
 ```
 
-Notes: `gh` CLI auth and `git` credential-store auth are independent (§6.20) — a successful
+Notes: `gh` CLI auth and `git` credential-helper auth are independent (§6.20) — a successful
 `git push` via the credential helper does not imply `gh` works, and vice versa.
 GitHub rejects files >100 MB; the 37 MB master passes, but prefer committing previews + source
-and attaching the master as a Release asset. Never commit `.git-credentials`, tokens, or `.env` files.
+and attaching the master as a Release asset. Never commit credential files, tokens, or `.env` files.
 
 ---
 
@@ -653,8 +658,8 @@ and attaching the master as a Release asset. Never commit `.git-credentials`, to
 7. **Never** start the full render before the keyframe gate passes (§5.1). A 12-minute render is cheaper than a wrong 12-minute render.
 8. **Never** trust a single loudness/resolution claim. Re-measure the master WAV and the encoded MP4 independently (`ebur128`, `ffprobe -count_frames`).
 9. **Never** commit vendored toolchains/caches (`.toolchain/`, `.cache/`, `.pydeps/`, `node_modules/`) — reinstall from §1.4 instead.
-10. **Always** keep the Shorts safe zone (top 200 / bottom 420 / right 180 / left 60), tie HUD switches to act ends,
-    and clear outgoing cards on whip-pans (§6.17–6.18). These three rules are where polish is won or lost.
+10. **Always** keep the Shorts safe zone (top 200 / bottom 420 / right 180 / left 60), tie act-header switches to act ends
+    (intra-act sublines may stay hero-relative, §3.5), and clear outgoing cards on whip-pans (§6.17–6.18).
 
 ---
 
