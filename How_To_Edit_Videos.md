@@ -1,7 +1,7 @@
 # How To Edit Videos — Automated 3D Shorts Pipeline Playbook
 
 > Production playbook for the deterministic Three.js + neural-TTS + FFmpeg pipeline that produced
-> `output/gemini_short_final.mp4` ("Why Gemini AI hits different.", 23.000 s).
+> `projects/gemini-short/output/gemini_short_final.mp4` ("Why Gemini AI hits different.", 23.000 s).
 > Every version, command, timestamp and measurement below was read from the actual files on disk
 > in this project (`package.json`, `package-lock.json`, `data/timeline.json`, `audio/audio_report.json`,
 > `logs/benchmark.json`, `logs/render_report.json`, `qa/qa_report.json`) — no placeholders, no guessing.
@@ -70,12 +70,18 @@ maxSamples=4  msaa=4  maxAnisotropy=16  webgl2=true
 ### 1.4 Folder layout & vendored dependencies
 
 ```
-gemini_short/                         # project root (this playbook lives here)
-├── How_To_Edit_Videos.md             # this file
-├── README.md                         # shipped-video report (specs, QA, backend disclosure)
+AI_Shorts/                            # repo root (monorepo; this playbook lives here)
+├── How_To_Edit_Videos.md             # this file (shared by all projects)
+├── README.md                         # monorepo index + projects table
 ├── AGENTS.md                         # 2-line lazy-load pointer to this playbook
 ├── .agents/skills/how-to-edit-videos/SKILL.md
-├── env.sh                            # PATH + PLAYWRIGHT_BROWSERS_PATH + PYTHONPATH + NODE_PATH
+├── .gitignore                        # **/.toolchain/, **/.cache/, **/.pydeps/, **/node_modules/, logs…
+└── projects/
+    ├── _template/README.md           # how to copy the shipped project as the next starter
+    └── gemini-short/                 # shipped project — tree below is THIS folder's contents
+        ├── README.md                 # shipped-video report (specs, QA, backend disclosure)
+        ├── AGENTS.md                 # project pointer (../../How_To_Edit_Videos.md)
+        ├── env.sh                    # PATH + PLAYWRIGHT_BROWSERS_PATH + PYTHONPATH + NODE_PATH
 ├── package.json / package-lock.json  # three 0.188.0, playwright 1.66.1, fontsource 5.3.1
 ├── requirements.txt                  # edge-tts>=7,<8, playwright>=1.50, numpy, scipy, Pillow
 ├── app/
@@ -115,7 +121,7 @@ gemini_short/                         # project root (this playbook lives here)
 ├── .cache/ms-playwright/             # Chromium headless shell (reinstall after restore, §6.14)
 ├── .pydeps/                          # pip --target installs: edge-tts 7.4.3, playwright 1.66.1, deps
 └── node_modules/                     # npm ci output (reinstall after restore, §6.14)
-../output/                            # deliverables (sibling of project root; = ./output/ from workspace root)
+projects/gemini-short/output/         # deliverables (project-local; each project owns its output/)
 ├── gemini_short_final.mp4            # 38,757,204 B, sha256 44b0a47a922a5fdf…fd7045
 ├── gemini_short_compressed_1080p.mp4 # 12,067,383 B (CRF23 derivative)
 ├── gemini_short_360p_preview.mp4     # 1,053,871 B (360x640 CRF30)
@@ -596,8 +602,8 @@ Everything else (server, browser launcher, capture loop, QA) stays byte-identica
 
 ```text
 ROLE: You are an autonomous 3D motion-graphics engineer. Build, verify, debug, render, mux and
-inspect end-to-end until a polished, upload-ready vertical Short exists at ./output/<name>_final.mp4
-(./output/ from the workspace root; ../output/ relative to the gemini_short project root).
+inspect end-to-end until a polished, upload-ready vertical Short exists at
+projects/<name>/output/<name>_final.mp4 (from the AI_Shorts repo root; output/ is project-local).
 Read ./How_To_Edit_Videos.md first and follow every rule in it (audio-first timeline, deterministic
 renderAtTime capture, local HTTP server with Range support, keyframe QA gate before full render,
 exact FFmpeg recipe in section 5). Do not use requestAnimationFrame or wall clocks for capture.

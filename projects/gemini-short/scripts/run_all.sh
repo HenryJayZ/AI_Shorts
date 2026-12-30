@@ -23,7 +23,7 @@ echo "== 4/7 visual self-audit keyframes + contact sheet =="
 GEMINI_WEBGL_BACKEND="$BACKEND" node scripts/render_keyframes.mjs
 python3 scripts/make_contact_sheet.py --kind keyframes
 
-echo "== 5/7 deterministic 60 fps CFR render -> ../output/gemini_short_final.mp4 =="
+echo "== 5/7 deterministic 60 fps CFR render -> output/gemini_short_final.mp4 =="
 GEMINI_WEBGL_BACKEND="$BACKEND" GEMINI_RENDER_WORKERS="$WORKERS" node scripts/render_final.mjs
 
 echo "== 6/7 QA: ffprobe / sync / loudness / faststart / extracted frames =="
@@ -31,4 +31,4 @@ python3 scripts/qa_final.py
 python3 scripts/make_contact_sheet.py --kind qa
 
 echo "== 7/7 done =="
-ls -lh ../output/gemini_short_final.mp4
+ls -lh output/gemini_short_final.mp4

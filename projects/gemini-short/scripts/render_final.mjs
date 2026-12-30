@@ -13,7 +13,7 @@
  *   GEMINI_WEBGL_BACKEND=auto|swiftshader|llvmpipe|hardware   (default auto)
  *   GEMINI_RENDER_WORKERS=1..4
  *   GEMINI_LIMIT_FRAMES=N     (test encode of the first N frames, output via GEMINI_OUTPUT)
- *   GEMINI_OUTPUT=/path.mp4   (override output; default ../output/gemini_short_final.mp4)
+ *   GEMINI_OUTPUT=/path.mp4   (override output; default <project>/output/gemini_short_final.mp4)
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -38,7 +38,7 @@ const BACKEND = process.env.GEMINI_WEBGL_BACKEND || 'auto';
 const WORKERS_REQ = parseInt(process.env.GEMINI_RENDER_WORKERS || '0', 10);
 const FINAL_OUT = process.env.GEMINI_OUTPUT
   ? path.resolve(process.env.GEMINI_OUTPUT)
-  : path.resolve(ROOT, '..', 'output', 'gemini_short_final.mp4');
+  : path.resolve(ROOT, 'output', 'gemini_short_final.mp4');
 const OUT_DIR = path.dirname(FINAL_OUT);
 const RENDER_DIR = path.join(OUT_DIR, path.basename(FINAL_OUT, '.mp4') + '.render_tmp');
 const LOG_DIR = path.join(ROOT, 'logs');

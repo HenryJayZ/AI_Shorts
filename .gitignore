@@ -1,14 +1,16 @@
-.toolchain/
-.cache/
-.pydeps/
-node_modules/
-logs/*.log
-logs/*.mp4
-logs/audit/*.png
-!logs/audit/transitions_sheet*.png
-logs/flash/*.png
-!logs/flash/flash_sheet.png
-audio/mix_raw.wav
-audio/master_audio_tmp.wav
+# Vendored toolchains / caches (reinstall per How_To_Edit_Videos.md §1.4) — any project level
+**/.toolchain/
+**/.cache/
+**/.pydeps/
+**/node_modules/
+# Render intermediates / logs (reports + sheets are kept, raw logs are not)
+**/logs/*.log
+**/logs/*.mp4
+**/logs/audit/*.png
+!**/logs/audit/transitions_sheet*.png
+**/logs/flash/*.png
+!**/logs/flash/flash_sheet.png
+**/audio/mix_raw.wav
+**/audio/master_audio_tmp.wav
 *.render_tmp/
 .DS_Store

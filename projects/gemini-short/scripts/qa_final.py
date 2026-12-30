@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Phase 5 QA for ./output/gemini_short_final.mp4.
+"""Phase 5 QA for <project>/output/gemini_short_final.mp4.
 
 Verifies container/stream specs, exact frame count, A/V drift, loudness, faststart,
 keyframe cadence, and extracts four verification PNGs (0.5s, 30%, 70%, final 0.5s)
@@ -18,7 +18,7 @@ from pathlib import Path
 from PIL import Image, ImageStat
 
 ROOT = Path(__file__).resolve().parent.parent
-FINAL = ROOT.parent / "output" / "gemini_short_final.mp4"
+FINAL = ROOT / "output" / "gemini_short_final.mp4"
 QA_DIR = ROOT / "qa"
 QA_DIR.mkdir(parents=True, exist_ok=True)
 FFMPEG = shutil.which("ffmpeg") or str(ROOT / ".toolchain/ffmpeg/ffmpeg")
